@@ -81,4 +81,5 @@ No strong employee-level trend emerged — the anomalies in employee behavior (d
 
 ## Contact
 
-The dataset and `.pbix` file used in this project are confidential and not included here. If you'd like to see the dashboard or discuss the methodology in more depth, feel free to reach out.
+The dataset and `.pbix` file used in this project are confidential and not included here. If you'd like to see the dashboard or discuss the methodology in more depth, feel free to reach out:
+- [LinkedIn](https://www.linkedin.com/in/yuliia-medun-a2408233a/)
